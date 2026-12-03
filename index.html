@@ -1,362 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Lydia &amp; Matthew</title>
-        <!-- Favicon -->
-        <link rel="icon" type="image/x-icon" href="favicon.ico" />
-        <!-- Font Awesome icons (free version) -->
-        <script src="https://use.fontawesome.com/releases/v7.2.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google Fonts -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Slab:wght@100;300;400;700&family=Lora:ital,wght@0,400..700;1,400..700&family=Corinthia:wght@400;700&family=Lavishly+Yours&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
-        <!-- Bootstrap CSS -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
-        <!-- Theme CSS -->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Celebrate the wedding of Lydia and Matthew on July 3, 2027 in the Alexandria Room at Edmond Town Hall in Newtown, Connecticut.">
+    <meta name="theme-color" content="#260d16">
+    <title>Lydia &amp; Matthew | July 3, 2027</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Great+Vibes&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body id="page-top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="site-nav" id="mainNav" aria-label="Primary navigation">
+        <div class="nav-inner">
+            <a class="monogram" href="#page-top" aria-label="Lydia and Matthew, home">L<span>&amp;</span>M</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+                <span class="menu-toggle-label">Menu</span><span class="menu-lines" aria-hidden="true"></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="#details">The day</a><a href="#information">Details</a><a href="#story">Our story</a><a href="#registry">Registry</a><a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
 
-        <!-- Navigation -->
-        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
-            <div class="container">
-                <a class="navbar-brand navbar-brand-script" href="#page-top">L<span class="navbar-brand-amp">&amp;</span>M</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                    Menu
-                    <i class="fas fa-bars ms-1" aria-hidden="true"></i>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
-                        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#about">Our Story</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#donate">Donate</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                    </ul>
+    <header class="hero" aria-labelledby="hero-title">
+        <div class="curtain curtain-left" aria-hidden="true"></div>
+        <div class="curtain curtain-right" aria-hidden="true"></div>
+        <div class="fireflies" aria-hidden="true"></div>
+        <div class="marquee reveal visible">
+            <div class="marquee-inner">
+                <p class="eyebrow">Together with joyful hearts</p>
+                <h1 id="hero-title"><span>Lydia</span> <b>&amp;</b> <span>Matthew</span></h1>
+                <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+                <p class="hero-invitation">invite you to celebrate their wedding</p>
+                <p class="hero-date"><time datetime="2027-07-03">Saturday, July 3, 2027</time></p>
+                <p class="hero-location">Edmond Town Hall · Newtown, Connecticut</p>
+            </div>
+        </div>
+        <div class="countdown" id="countdown" aria-label="Countdown to the wedding" aria-live="off">
+            <div><strong id="cd-days">--</strong><span>Days</span></div><div><strong id="cd-hours">--</strong><span>Hours</span></div><div><strong id="cd-mins">--</strong><span>Minutes</span></div><div><strong id="cd-secs">--</strong><span>Seconds</span></div>
+        </div>
+        <a class="hero-cta" href="#details">Open the invitation</a><div class="stage-floor" aria-hidden="true"></div>
+        <button class="motion-toggle" type="button" hidden>Pause fireflies</button>
+    </header>
+
+    <main id="main-content">
+        <section class="intro marble-section" id="details">
+            <div class="section-shell intro-grid">
+                <div class="section-kicker reveal">The celebration</div>
+                <div class="intro-copy reveal reveal-delay-1">
+                    <h2>One beautiful room.<br>One unforgettable night.</h2>
+                    <p>Join us indoors for an elegant evening of dinner, drinks, music, and dancing as we begin our next chapter together.</p>
+                </div>
+                <div class="event-card reveal reveal-delay-2" aria-label="Wedding date and location">
+                    <span class="event-card-top">Save the date</span><strong>03</strong><span class="event-card-month">July · 2027</span><span class="event-card-place">Newtown, CT</span>
                 </div>
             </div>
-        </nav>
+        </section>
 
-        <!-- Masthead -->
-        <header class="masthead">
-            <div class="particles"></div>
-            <div class="container masthead-container">
-                <div class="masthead-heading masthead-title">Lydia &amp; Matthew</div>
-                <div class="masthead-subheading masthead-subtitle">Est. 2027</div>
-                <!-- Countdown timer (date set in scripts.js) -->
-                <div class="outer-boxed countdown-outer-box">
-                    <div class="boxed countdown-box">
-                        <div class="countdown-wrapper" id="countdown">
-                            <div class="countdown-unit">
-                                <div class="countdown-number" id="cd-days">--</div>
-                                <div class="countdown-label">Days</div>
-                            </div>
-                            <div class="countdown-separator">:</div>
-                            <div class="countdown-unit">
-                                <div class="countdown-number" id="cd-hours">--</div>
-                                <div class="countdown-label">Hours</div>
-                            </div>
-                            <div class="countdown-separator">:</div>
-                            <div class="countdown-unit">
-                                <div class="countdown-number" id="cd-mins">--</div>
-                                <div class="countdown-label">Minutes</div>
-                            </div>
-                            <div class="countdown-separator">:</div>
-                            <div class="countdown-unit">
-                                <div class="countdown-number" id="cd-secs">--</div>
-                                <div class="countdown-label">Seconds</div>
-                            </div>
-                        </div>
-                    </div>
+        <section class="information" id="information">
+            <div class="section-shell">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">Plan your evening</p><h2>The details</h2><p>Everything you need to arrive ready to celebrate.</p>
                 </div>
-
-                <a class="btn btn-primary btn-xl text-uppercase btn-frosted" href="#info">
-                    Be our guest!
-                    <svg class="btn-border" width="100%" height="100%" viewBox="0 0 200 60" preserveAspectRatio="none">
-                        <rect x="1" y="1" width="198" height="58" rx="27" ry="27" fill="none" stroke="#FFD700" stroke-width="2" stroke-dasharray="60 162" />
-                    </svg>
-                </a>
-            </div>
-        </header>
-
-        <!-- Quick Info -->
-        <section class="page-section section-cream" id="info">           
-            <div class="container">
-                <img src="assets/img/floral-seperator.png" class="floral-separator"/>
-                <div class="text-center reveal">
-                    <h2 class="section-heading">With joyful hearts, we invite you to our wedding!</h2>
-                    <p>We are hosting a semi-formal, beautiful wedding in our backyard. You can expect drinks, food, music, dancing and good times. It will be a glorious union.</p>
-                    <br/>
+                <div class="detail-grid">
+                    <article class="detail-card reveal"><h3>When</h3><p class="detail-lead"><time datetime="2027-07-03T17:00:00-04:00">Saturday<br>July 3, 2027</time></p><p>The celebration begins at 5:00 in the evening.</p></article>
+                    <article class="detail-card reveal reveal-delay-1"><h3>Where</h3><p class="detail-lead">Edmond Town Hall</p><p>Alexandria Room<br>Newtown, Connecticut</p></article>
+                    <article class="detail-card reveal reveal-delay-2"><h3>Attire</h3><p class="detail-lead">Formal<br>Celebration</p><p>Dress for a polished evening of dinner and dancing.</p></article>
                 </div>
-                <div class="row text-center">
-                    <div class="col-md-4 reveal reveal-delay-1">
-                        <div class="wreath-wrapper">
-                            <img src="assets/img/wreath.png" class="floral-wreath"/>
-                            <span class="fa-stack fa-4x">
-                                <i class="fas fa-circle fa-stack-2x text-primary shadow-circle" aria-hidden="true"></i>
-                                <i class="fas fa-calendar-days fa-stack-1x fa-inverse" aria-hidden="true"></i>
-                            </span>
-                        </div>
-                        <h4 class="my-3">When</h4>
-                        <p class="text-muted">June 26, 2027</p>
-                    </div>
-                    <div class="col-md-4 clickable reveal reveal-delay-2" onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=15+Pleasant+Hill+Rd,+Newtown,+CT', '_blank')">
-                        <div class="wreath-wrapper">
-                            <img src="assets/img/wreath.png" class="floral-wreath"/>
-                            <span class="fa-stack fa-4x">
-                                <i class="fas fa-circle fa-stack-2x text-primary shadow-circle" aria-hidden="true"></i>
-                                <i class="fas fa-location-arrow fa-stack-1x fa-inverse" aria-hidden="true"></i>
-                            </span>
-                        </div>
-                        <h4 class="my-3">Where</h4>
-                        <p class="text-muted">Newtown, CT</p>
-                    </div>
-                    <div class="col-md-4 reveal reveal-delay-3">
-                        <div class="wreath-wrapper">
-                            <img src="assets/img/wreath.png" class="floral-wreath"/>
-                            <span class="fa-stack fa-4x">
-                                <i class="fas fa-circle fa-stack-2x text-primary shadow-circle" aria-hidden="true"></i>
-                                <i class="fas fa-heart fa-stack-1x fa-inverse" aria-hidden="true"></i>
-                            </span>
-                        </div>
-                        <h4 class="my-3">Why</h4>
-                        <p class="text-muted">Because we're in love!</p>
+                <div class="faq-panel reveal">
+                    <div class="faq-intro"><p class="section-kicker">Good to know</p><h2>Before the curtain rises</h2></div>
+                    <div class="faq-list">
+                        <details><summary><span>Food &amp; drink</span><i aria-hidden="true"></i></summary><p>We’ll have a catered dinner and an open bar.</p></details>
+                        <details><summary><span>Is the celebration indoors?</span><i aria-hidden="true"></i></summary><p>Yes. The festivities will take place inside, so you can celebrate comfortably whatever the weather.</p></details>
+                        <details><summary><span>Can children attend?</span><i aria-hidden="true"></i></summary><p>Yes, children are welcome. There is no need to arrange a sitter.</p></details>
+                        <details><summary><span>Parking &amp; arrival</span><i aria-hidden="true"></i></summary><p>Parking and arrival instructions will be shared with guests before the wedding.</p></details>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- FAQ -->
-        <section class="page-section section-green" id="faq">
-            <div class="container">
-                <div class="text-center reveal">
-                    <h2 class="section-heading"><div class="outer-boxed"><div class="boxed">Information</div></div></h2>
-                    <h3 class="section-subheading">Answers to some common questions.</h3>
-                </div>
-                <div class="row">
-                    <div class="col-lg-4 col-sm-6 mb-4 reveal reveal-delay-1">
-                        <div class="faq">
-                            <div class="d-flex align-items-center gap-3 faq-header">
-                                <i class="fa-solid fa-champagne-glasses fa-2x" aria-hidden="true"></i>
-                                <div>
-                                    <div class="info">Drinks</div>
-                                    <div class="">Open bar</div>
-                                </div>
-                            </div>
-                            <br/>
-                            <p>Please enjoy beer, wine, cocktails and more on us!</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4 reveal reveal-delay-2">
-                        <div class="faq">
-                            <div class="d-flex align-items-center gap-3 faq-header">
-                                <i class="fa-solid fa-utensils fa-2x" aria-hidden="true"></i>
-                                <div>
-                                    <div class="info">Food</div>
-                                    <div class="">Plated dinner</div>
-                                </div>
-                            </div>
-                            <br/>
-                            <p>Hors d'oeuvres plus an outdoor, plated dinner.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4 reveal reveal-delay-3">
-                        <div class="faq">
-                            <div class="d-flex align-items-center gap-3 faq-header">
-                                <i class="fa-solid fa-house fa-2x" aria-hidden="true"></i>
-                                <div>
-                                    <div class="info">Venue</div>
-                                    <div class="">Our backyard</div>
-                                </div>
-                            </div>
-                            <br/>
-                            <p>Thoughtfully designed by the bride and groom.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0 reveal reveal-delay-1">
-                        <div class="faq">
-                            <div class="d-flex align-items-center gap-3 faq-header">
-                                <i class="fa-solid fa-user-tie fa-2x" aria-hidden="true"></i>
-                                <div>
-                                    <div class="info">Dresscode</div>
-                                    <div class="">Formal</div>
-                                </div>
-                            </div>
-                            <br/>
-                            <p>Show up in your Sunday best.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 mb-4 mb-sm-0 reveal reveal-delay-2">
-                        <div class="faq">
-                            <div class="d-flex align-items-center gap-3 faq-header">
-                                <i class="fa-solid fa-children fa-2x" aria-hidden="true"></i>
-                                <div>
-                                    <div class="info">Kids</div>
-                                    <div class="">Welcome.</div>
-                                </div>
-                            </div>
-                            <br/>
-                            <p>No need for a sitter.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-sm-6 reveal reveal-delay-3">
-                        <div class="faq">
-                            <div class="d-flex align-items-center gap-3 faq-header">
-                                <i class="fa-solid fa-square-parking fa-2x" aria-hidden="true"></i>
-                                <div>
-                                    <div class="info">Parking</div>
-                                    <div class="">Dodingtown Firehouse</div>
-                                </div>
-                            </div>
-                            <br/>
-                            <p>We will arrange for a 1 minute shuttle.</p>
-                        </div>
-                    </div>
+        <section class="story marble-section" id="story">
+            <div class="section-shell">
+                <div class="section-heading dark reveal"><p class="section-kicker">Lydia &amp; Matthew</p><h2>Our story</h2><p>Little moments that led us here.</p></div>
+                <div class="story-grid">
+                    <article class="story-moment story-text reveal"><time datetime="2023">2023</time><h3>The beginning</h3><p>We sat across the table in a moment of serendipity—a curious bliss we both felt deeply.</p></article>
+                    <figure class="story-photo reveal reveal-delay-1"><img src="assets/img/about/2.png" alt="Lydia and Matthew relaxing together on their first trip" loading="lazy" width="399" height="400"><figcaption><span>June 2024</span> Our first trip</figcaption></figure>
+                    <figure class="story-photo story-photo-tall reveal"><img src="assets/img/about/3.png" alt="Lydia and Matthew sharing an everyday moment together" loading="lazy" width="401" height="400"><figcaption><span>2025</span> The little moments</figcaption></figure>
+                    <article class="story-moment story-quote reveal reveal-delay-1"><p>“Each day, we fell in love with all the little moments that made up our life.”</p></article>
+                    <figure class="story-photo story-proposal reveal reveal-delay-2"><img src="assets/img/about/4.png" alt="Lydia's engagement ring as the couple holds hands" loading="lazy" width="399" height="400"><figcaption><span>February 2026</span> A new beginning</figcaption></figure>
                 </div>
             </div>
         </section>
 
-        <!-- About -->
-        <section class="page-section section-cream" id="about">
-            <div class="container">
-                <div class="text-center reveal">
-                    <h2 class="section-heading">About</h2>
-                    <h3 class="section-subheading text-muted">A glimpse into our timeline.</h3>
-                </div>
-                <ul class="timeline">
-                    <li>
-                        <div class="timeline-image timeline-image-blue"></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading">
-                                <h4>2023</h4>
-                                <h4 class="subheading">The Beginning</h4>
-                            </div>
-                            <div class="timeline-body"><p class="text-muted">We sat across the table in a moment of serendipity, a curious bliss we both felt deeply.</p></div>
-                        </div>
-                    </li>
-                    <li class="timeline-inverted">
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/2.png" alt="Lydia and Matthew on their first trip" /></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading">
-                                <h4>June 2024</h4>
-                                <h4 class="subheading">First Trip</h4>
-                            </div>
-                            <div class="timeline-body"><p class="text-muted">We watched the sunrise from our hammock, swinging in the trees without a thought for the world.</p></div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/3.png" alt="Little moments together" /></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading">
-                                <h4>2025</h4>
-                                <h4 class="subheading">Little Moments</h4>
-                            </div>
-                            <div class="timeline-body"><p class="text-muted">We found that each day, we loved all the little moments that made up our life.</p></div>
-                        </div>
-                    </li>
-                    <li class="timeline-inverted">
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/4.png" alt="The proposal" /></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading">
-                                <h4>February 2026</h4>
-                                <h4 class="subheading">A New Beginning</h4>
-                            </div>
-                            <div class="timeline-body"><p class="text-muted">We realized there was nothing in the world that could separate us. We decided to step towards a new beginning, to the rest of our life.</p></div>
-                        </div>
-                    </li>
-                    <li class="timeline-inverted">
-                        <div class="timeline-image timeline-image-blue">
-                            <h4>
-                                Be Part
-                                <br />
-                                Of Our
-                                <br />
-                                Story!
-                            </h4>
-                        </div>
-                    </li>
-                </ul>
+        <section class="registry" id="registry">
+            <div class="section-shell registry-layout">
+                <div class="registry-copy reveal"><p class="section-kicker">With gratitude</p><h2>Your presence is our greatest gift.</h2><p>In lieu of physical gifts, please consider contributing toward our first home. We are grateful for anything at all—and most of all, to celebrate with you.</p></div>
+                <div class="registry-actions reveal reveal-delay-1"><a class="button button-gold" href="https://paypal.me/mlwedding27" target="_blank" rel="noopener noreferrer">Contribute with PayPal</a><a class="button button-outline" href="https://www.venmo.com/u/ml-wedding" target="_blank" rel="noopener noreferrer">Contribute with Venmo</a></div>
             </div>
         </section>
 
-        <!-- Donate -->
-        <section class="page-section section-green" id="donate">
-            <div class="container">
-                <div class="text-center reveal">
-                    <h2 class="section-heading"><div class="outer-boxed"><div class="boxed">Registry</div></div></h2>
-                    <h3 class="section-subheading">In lieu of physical gifts, please consider donating money towards our first home. We are gracious to receive anything at all, but we are very limited on space.</h3>
-                </div>
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div class="team-member clickable">
-                            <span class="fa-stack fa-4x" onclick="window.open('https://paypal.me/mlwedding27', '_blank')">
-                                <i class="fas fa-circle fa-stack-2x text-primary shadow-circle" aria-hidden="true"></i>
-                                <i class="fa-brands fa-paypal fa-stack-1x fa-inverse fa-beat-fade" aria-hidden="true"></i>
-                            </span>
-                            <span class="fa-stack fa-4x" onclick="window.open('https://www.venmo.com/u/ml-wedding', '_blank')">
-                                <i class="fas fa-circle fa-stack-2x text-primary shadow-circle" aria-hidden="true"></i>
-                                <i class="fa-brands fa-venmo-v fa-stack-1x fa-inverse fa-beat-fade fa-sm" aria-hidden="true"></i>
-                            </span>
-                            <h4>Donate</h4>
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-lg-8 mx-auto text-center"><p class="large">Help us on our journey!</p></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section class="page-section" id="contact">
-            <div class="container">
-                <div class="text-center reveal">
-                    <h2 class="section-heading">Contact Us</h2>
-                    <h3 class="section-subheading text-muted">Send us your thoughts</h3>
-                </div>
-                <form action="https://api.web3forms.com/submit" method="POST" id="contactForm">
-                    <input type="hidden" name="access_key" value="e1b4f468-3d9f-4ea3-a4f6-a1ce8161fbe0">
-                    <div class="row align-items-stretch mb-5">
-                        <div class="col-md-6">
-                            <div class="form-group">
-                                <input class="form-control" id="name" type="text" placeholder="Your Name *" name="name" required/>
-                            </div>
-                            <div class="form-group">
-                                <input class="form-control" id="email" type="email" placeholder="Your Email *" name="email" required/>
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="form-group form-group-textarea mb-md-0">
-                                <textarea class="form-control" id="message" placeholder="Your Message *" name="message" required style="min-height: 300px;"></textarea>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="text-center">
-                        <button class="btn btn-primary btn-xl text-uppercase" id="submitButton" type="submit">Send Message</button>
-                    </div>
-                    <!-- Success message shown after valid submit -->
-                    <div class="form-success-msg" id="formSuccess">
-                        Thank you! We'll be in touch soon ♥
-                    </div>
+        <section class="contact marble-section" id="contact">
+            <div class="section-shell contact-layout">
+                <div class="contact-copy reveal"><p class="section-kicker">A note to the couple</p><h2>Questions or well wishes?</h2><p>Send us a message and we’ll be in touch.</p></div>
+                <form class="contact-form reveal reveal-delay-1" action="https://api.web3forms.com/submit" method="POST" id="contactForm">
+                    <input type="hidden" name="access_key" value="e1b4f468-3d9f-4ea3-a4f6-a1ce8161fbe0"><input type="hidden" name="subject" value="New message from the wedding website"><input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off">
+                    <div class="field-row"><div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div></div>
+                    <div class="field"><label for="message">Your message</label><textarea id="message" name="message" rows="5" required></textarea></div><button class="button button-dark" id="submitButton" type="submit">Send your note</button>
                 </form>
             </div>
         </section>
+    </main>
 
-        <!-- Footer -->
-        <footer class="footer py-4 footer-dark">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-12 text-center">Made with <i class="fa-solid fa-heart" aria-hidden="true"></i> | Matthew White 2026</div>
-                </div>
-            </div>
-        </footer>
-
-        <!-- Bootstrap JS -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Theme JS -->
-        <script src="js/scripts.js"></script>
-    </body>
+    <footer class="site-footer"><a class="monogram footer-monogram" href="#page-top" aria-label="Back to top">L<span>&amp;</span>M</a><p>July 3, 2027 · Edmond Town Hall · Newtown, Connecticut</p><p class="footer-credit">Made with love by Matthew · <span id="currentYear">2026</span></p></footer>
+    <script src="js/scripts.js"></script>
+</body>
 </html>
